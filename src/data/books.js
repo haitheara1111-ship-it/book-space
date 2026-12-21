@@ -1,0 +1,51 @@
+
+export const books = [
+  {
+    id: 1,
+    title: 'The Great Gatsby',
+    author: 'F. Scott Fitzgerald',
+    category: 'Classic',
+    price: 12.99,
+    image: 'https://covers.openlibrary.org/b/id/7222246-L.jpg',
+  },
+  {
+    id: 2,
+    title: 'Atomic Habits',
+    author: 'James Clear',
+    category: 'Self-Help',
+    price: 15.50,
+    image: 'https://covers.openlibrary.org/b/id/12547191-L.jpg',
+  },
+  {
+    id: 3,
+    title: 'Rich Dad Poor Dad',
+    author: 'Robert Kiyosaki',
+    category: 'Finance',
+    price: 13.99,
+    image: 'https://covers.openlibrary.org/b/id/11101264-L.jpg',
+  },
+  {
+    id: 4,
+    title: 'The Alchemist',
+    author: 'Paulo Coelho',
+    category: 'Fiction',
+    price: 10.99,
+    image: 'https://covers.openlibrary.org/b/id/8108691-L.jpg',
+  },
+  {
+    id: 5,
+    title: 'Clean Code',
+    author: 'Robert C. Martin',
+    category: 'Programming',
+    price: 25.00,
+    image: 'https://covers.openlibrary.org/b/id/10521270-L.jpg',
+  },
+  {
+    id: 6,
+    title: 'The Psychology of Money',
+    author: 'Morgan Housel',
+    category: 'Finance',
+    price: 18.00,
+    image: 'https://covers.openlibrary.org/b/id/10958382-L.jpg',
+  },
+]
